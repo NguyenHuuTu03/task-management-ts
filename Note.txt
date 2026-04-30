@@ -1,3 +1,4 @@
 - npm i --save-dev typescript // cài đặt thư viện typescript chạy trong môi trường dev(vì khi gửi lên online chỉ chạy js)
 - npm i --save-dev ts-node // thư viện tự động reload lại ts trong môi trường Node.js
 - npm i --save-dev @types/node @types/express // thư viện để chạy được typescript trong express
+- npm i pre-commit rimraf
