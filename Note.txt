@@ -1,4 +1,16 @@
 - npm i --save-dev typescript // cài đặt thư viện typescript chạy trong môi trường dev(vì khi gửi lên online chỉ chạy js)
 - npm i --save-dev ts-node // thư viện tự động reload lại ts trong môi trường Node.js
 - npm i --save-dev @types/node @types/express // thư viện để chạy được typescript trong express
-- npm i pre-commit rimraf
+- npm i pre-commit rimraf (2 thư viện: pre-commit (thực hiện hành động trước khi commit), rimraf)
+- thêm vào phần scripts trong file package.json 
+"start": "nodemon index.ts",
+    "build": "rimraf dist && tsc",
+    "ts.check": "tsc --project tsconfig.json",
+    "add-build": "git add dist",
+
+- thêm vào phần dưới 
+  "pre-commit": [
+    "ts.check",
+    "build",
+    "add-build"
+  ],
